@@ -1,13 +1,13 @@
-import { useState } from 'react';
-import { Form } from './Form';
-import './App.css';
+import { useState } from 'react'
+import { Form } from './Form'
+import './App.css'
 
 function App() {
-  const [formData, setFormData] = useState<Record<string, string>>({});
+  const [formData, setFormData] = useState<Record<string, string>>({})
 
   const onSubmit = () => {
-    console.log('formData', JSON.stringify(formData));
-  };
+    console.log('formData', JSON.stringify(formData))
+  }
 
   return (
     <Form setFormData={setFormData}>
@@ -21,7 +21,7 @@ function App() {
 
       <Form.Button onClick={onSubmit}>Сохранить</Form.Button>
     </Form>
-  );
+  )
 }
 
-export default App;
+export default App
